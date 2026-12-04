@@ -1,6 +1,9 @@
-# <img src="site/images/SharpProjectStarterLogo.svg" height=24px title="Logo" alt="" /> Sharp Project Starter
+# <img src="docs/images/SharpProjectStarterLogo.svg" height=24px title="Logo" alt="" /> Sharp Project Starter
 
-[![Build](https://github.com/Werecodent/SharpProjectStarter/actions/workflows/integration.yml/badge.svg?branch=main)](https://github.com/Werecodent/SharpProjectStarter/actions/workflows/integration.yml) [![CodeCov Coverage](https://codecov.io/gh/Werecodent/SharpProjectStarter/branch/main/graph/badge.svg)](https://codecov.io/gh/Werecodent/SharpProjectStarter/branch/main) [![GitHub Sponsors](https://img.shields.io/github/sponsors/Werecodent?logo=githubsponsors)](https://github.com/sponsors/Werecodent)
+[![[Documentation]](https://img.shields.io/website?url=https%3A%2F%2Fwerecodent.github.io%2FSharpProjectStarter&logo=githubactions&label=documentation)](https://werecodent.github.io/SharpProjectStarter)
+[![[Build]](https://github.com/Werecodent/SharpProjectStarter/actions/workflows/integration.yml/badge.svg?branch=main)](https://github.com/Werecodent/SharpProjectStarter/actions/workflows/integration.yml)
+[![[Coverage]](https://codecov.io/gh/Werecodent/SharpProjectStarter/branch/main/graph/badge.svg)](https://codecov.io/gh/Werecodent/SharpProjectStarter/branch/main)
+[![[Sponsors]](https://img.shields.io/github/sponsors/Werecodent?logo=githubsponsors)](https://github.com/sponsors/Werecodent)
 
 (This project is under construction at the moment; be cautious of incomplete instructions.)
 
@@ -25,7 +28,7 @@ Customize the project for your own use by following these steps:
 
 Visit the [documentation site](https://werecodent.github.io/SharpProjectStarter/) for more information and how to get started.
 
-A local site can be built from the source code using the terminal command "./build/run.sh serveSite".
+A local site can be built from the source code using the terminal command "./build/run.sh serveDocs".
 
 ## Sponsors
 
@@ -44,7 +47,7 @@ View the [license](LICENSE) file for more details.
 
 ## Acknowledgments
 
-* [CreateAndFake](https://github.com/CreateAndFake/CreateAndFake): For testing behavior.
+* [CreateAndFake](https://github.com/Werecodent/CreateAndFake): For testing behavior.
 * [xUnit](https://github.com/xunit/xunit) + [bUnit](https://bunit.dev): For running tests.
 * [Coverlet](https://github.com/tonerdo/coverlet) + [ReportGenerator](https://danielpalme.github.io/ReportGenerator) + [CodeCov](https://codecov.io): For test coverage.
 * [Bullseye](https://github.com/adamralph/bullseye) + [SimpleExec](https://github.com/adamralph/simple-exec) + [MinVer](https://github.com/adamralph/minver): For project building.

@@ -1,11 +1,9 @@
 ﻿using System.Globalization;
-using CreateAndFake;
-using CreateAndFake.Fluent;
 using Xunit;
 
 namespace Werecodent.SharpProjectStarter.Library.Tests;
 
-public static class TextCheckerTests
+public sealed class TextCheckerTests() : AutoTester(typeof(TextChecker))
 {
     [Fact]
     internal static void IsOnlyNumbersAndLetters_MatchesNumbers()

@@ -41,6 +41,7 @@
         "runsettings",
         "signoff",
         "targetdir",
+        "testsettings",
         "Werebunny",
         "Werecodent",
         "xunit"
@@ -50,7 +51,7 @@
         "**/var/folders/",
         ".vscode/",
         "artifacts/",
-        "site/template/",
+        "docs/template/",
         ".editorconfig",
         ".gitignore",
         "nuget.config"
