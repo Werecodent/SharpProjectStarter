@@ -41,6 +41,7 @@
         "runsettings",
         "signoff",
         "targetdir",
+        "testsettings",
         "Werebunny",
         "Werecodent",
         "xunit"

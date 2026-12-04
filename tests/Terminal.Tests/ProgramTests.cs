@@ -1,10 +1,13 @@
-﻿using CreateAndFake.Fluent;
+﻿using Werecodent.CreateAndFake.TesterTool;
 using Xunit;
 
 namespace Werecodent.SharpProjectStarter.Terminal.Tests;
 
-public static class ProgramTests
+public sealed class ProgramTests() : AutoTester(typeof(Program))
 {
+    protected override Func<TesterOptions, TesterOptions>? OptionConfiguration { get; } =
+        opt => opt with { MethodsToIgnore = [nameof(Program.Main)] };
+
     [Fact]
     internal static void Main_Runs()
     {

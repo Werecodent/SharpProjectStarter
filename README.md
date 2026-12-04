@@ -1,5 +1,6 @@
 # <img src="docs/images/SharpProjectStarterLogo.svg" height=24px title="Logo" alt="" /> Sharp Project Starter
 
+[![[Documentation]](https://img.shields.io/website?url=https%3A%2F%2Fwerecodent.github.io%2FSharpProjectStarter&logo=githubactions&label=documentation)](https://werecodent.github.io/SharpProjectStarter)
 [![[Build]](https://github.com/Werecodent/SharpProjectStarter/actions/workflows/integration.yml/badge.svg?branch=main)](https://github.com/Werecodent/SharpProjectStarter/actions/workflows/integration.yml)
 [![[Coverage]](https://codecov.io/gh/Werecodent/SharpProjectStarter/branch/main/graph/badge.svg)](https://codecov.io/gh/Werecodent/SharpProjectStarter/branch/main)
 [![[Sponsors]](https://img.shields.io/github/sponsors/Werecodent?logo=githubsponsors)](https://github.com/sponsors/Werecodent)
@@ -46,7 +47,7 @@ View the [license](LICENSE) file for more details.
 
 ## Acknowledgments
 
-* [CreateAndFake](https://github.com/CreateAndFake/CreateAndFake): For testing behavior.
+* [CreateAndFake](https://github.com/Werecodent/CreateAndFake): For testing behavior.
 * [xUnit](https://github.com/xunit/xunit) + [bUnit](https://bunit.dev): For running tests.
 * [Coverlet](https://github.com/tonerdo/coverlet) + [ReportGenerator](https://danielpalme.github.io/ReportGenerator) + [CodeCov](https://codecov.io): For test coverage.
 * [Bullseye](https://github.com/adamralph/bullseye) + [SimpleExec](https://github.com/adamralph/simple-exec) + [MinVer](https://github.com/adamralph/minver): For project building.
