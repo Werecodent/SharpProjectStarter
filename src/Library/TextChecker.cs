@@ -8,6 +8,13 @@ public static class TextChecker
     /// <returns>True if valid; false otherwise.</returns>
     public static bool IsOnlyNumbersAndLetters(string input)
     {
-        return input.All(char.IsLetterOrDigit);
+        if (input.Length > 0)
+        {
+            return input.All(char.IsLetterOrDigit);
+        }
+        else
+        {
+            return true;
+        }
     }
 }
