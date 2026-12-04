@@ -50,7 +50,7 @@
         "**/var/folders/",
         ".vscode/",
         "artifacts/",
-        "site/template/",
+        "docs/template/",
         ".editorconfig",
         ".gitignore",
         "nuget.config"

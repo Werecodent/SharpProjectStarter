@@ -6,7 +6,6 @@
     <EnableNETAnalyzers>true</EnableNETAnalyzers>
     <AnalysisMode>All</AnalysisMode>
     <EnforceCodeStyleInBuild>true</EnforceCodeStyleInBuild>
-    <RootNamespace>Werecodent.SharpProjectStarter.$(MSBuildProjectName)</RootNamespace>
     <MinVerTagPrefix>v</MinVerTagPrefix>
   </PropertyGroup>
 
