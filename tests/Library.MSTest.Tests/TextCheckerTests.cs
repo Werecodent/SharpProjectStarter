@@ -6,15 +6,6 @@ namespace Werecodent.SharpProjectStarter.Library.MSTest.Tests;
 public sealed class TextCheckerTests() : AutoTester(typeof(TextChecker))
 {
     [TestMethod]
-    public Task Tester_CheckTestStack()
-    {
-        return Tools.Tester.PreventsNullRefExceptionAsync(
-            typeof(TextChecker),
-            TestContext!.CancellationToken
-        );
-    }
-
-    [TestMethod]
     public void IsOnlyNumbersAndLetters_MatchesNumbers()
     {
         int value = Math.Abs(Tools.Randomizer.Create<int>());
