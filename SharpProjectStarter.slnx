@@ -4,6 +4,8 @@
     <Project Path="src/Terminal/Werecodent.SharpProjectStarter.Terminal.csproj" />
   </Folder>
   <Folder Name="/tests/">
+    <Project Path="tests/Library.NUnit.Tests/Werecodent.SharpProjectStarter.Library.NUnit.Tests.csproj" />
+    <Project Path="tests/Library.MSTest.Tests/Werecodent.SharpProjectStarter.Library.MSTest.Tests.csproj" />
     <Project Path="tests/Library.Tests/Werecodent.SharpProjectStarter.Library.Tests.csproj" />
     <Project Path="tests/Terminal.Tests/Werecodent.SharpProjectStarter.Terminal.Tests.csproj" />
   </Folder>

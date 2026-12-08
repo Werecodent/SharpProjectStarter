@@ -1,0 +1,21 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net11.0</TargetFramework>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\Library\Werecodent.SharpProjectStarter.Library.csproj" />
+  </ItemGroup>
+
+    <ItemGroup>
+    <PackageReference Include="Werecodent.CreateAndFake.MSTest.v4" Version="2.0.3-alpha.0.1" />
+    <PackageReference Include="MSTest.TestFramework" Version="4.5.3" />
+    <PackageReference Include="MSTest.TestAdapter" Version="4.5.3" PrivateAssets="All" />
+    <Using Include="Microsoft.VisualStudio.TestTools.UnitTesting" />
+
+    <Using Include="Werecodent.CreateAndFake" />
+    <Using Include="Werecodent.CreateAndFake.Faking" />
+    <Using Include="Werecodent.CreateAndFake.Fluent" />
+    <Using Include="Werecodent.CreateAndFake.MSTest.v4" />
+  </ItemGroup>
+</Project>

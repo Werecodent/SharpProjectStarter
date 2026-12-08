@@ -1,0 +1,22 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net11.0</TargetFramework>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\Library\Werecodent.SharpProjectStarter.Library.csproj" />
+  </ItemGroup>
+
+    <ItemGroup>
+    <PackageReference Include="Werecodent.CreateAndFake.NUnit.v3" Version="2.0.3-alpha.0.1" />
+    <PackageReference Include="nunit" Version="5.0.0" />
+    <PackageReference Include="NUnit3TestAdapter" Version="6.4.0" PrivateAssets="All" />
+    <PackageReference Include="TestCentric.Metadata" Version="3.0.4" />
+    <Using Include="NUnit.Framework" />
+
+    <Using Include="Werecodent.CreateAndFake" />
+    <Using Include="Werecodent.CreateAndFake.Faking" />
+    <Using Include="Werecodent.CreateAndFake.Fluent" />
+    <Using Include="Werecodent.CreateAndFake.NUnit.v3" />
+  </ItemGroup>
+</Project>
