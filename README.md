@@ -9,20 +9,20 @@
 
 Everything you need to get a quick start for a C# project on GitHub! Useful as a template, a few find+replace actions and you're immediately ready to go, or just a useful reference. Contains:
 
-1) All the special GitHub project files to make your project polished.
-2) A variety of sample projects to fit whatever you want to do.
-3) Build workflows with test coverage collection.
-4) Clean project structure with all output directed to './artifacts'.
-5) Even the start of a [documentation site](https://Werecodent.github.io/SharpProjectStarter/) using GitHub pages.
+1. All the special GitHub project files to make your project polished.
+2. A variety of sample projects to fit whatever you want to do.
+3. Build workflows with test coverage collection.
+4. Clean project structure with all output directed to './artifacts'.
+5. Even the start of a [documentation site](https://Werecodent.github.io/SharpProjectStarter/) using GitHub pages.
 
 ## Instructions
 
 Customize the project for your own use by following these steps:
 
-1) Replace all instance of "Werecodent" with your organization's name (or empty).
-2) Replace all instances of "SharpProjectStarter" & "Sharp Project Starter" with your project's name.
-3) Install "CodeCov" as a GitHub app to the project/organization and set it up, or remove all references.
-4) Tweak existing code as needed and begin coding.
+1. Replace all instance of "Werecodent" with your organization's name (or empty).
+2. Replace all instances of "SharpProjectStarter" & "Sharp Project Starter" with your project's name.
+3. Install "CodeCov" as a GitHub app to the project/organization and set it up, or remove all references.
+4. Tweak existing code as needed and begin coding.
 
 ## Documentation
 
@@ -41,18 +41,16 @@ If you're looking to contribute, thanks for your interest. Feel free to submit r
 
 ## License
 
-This Source Code Form is subject to the terms of the Mozilla Public License, v. 2.0. If a copy of the MPL was not distributed with this file, You can obtain one at https://mozilla.org/MPL/2.0/.
-
-View the [license](LICENSE) file for more details.
+This template uses the BSD Zero Clause License for absolute compatibility with whatever project license the template is used for with no conditions on use. Make sure to replace the [license](LICENSE.txt) with the project's intended license.
 
 ## Acknowledgments
 
-* [CreateAndFake](https://github.com/Werecodent/CreateAndFake): For testing behavior.
-* [xUnit](https://github.com/xunit/xunit) + [bUnit](https://bunit.dev): For running tests.
-* [Coverlet](https://github.com/tonerdo/coverlet) + [ReportGenerator](https://danielpalme.github.io/ReportGenerator) + [CodeCov](https://codecov.io): For test coverage.
-* [Bullseye](https://github.com/adamralph/bullseye) + [SimpleExec](https://github.com/adamralph/simple-exec) + [MinVer](https://github.com/adamralph/minver): For project building.
-* [AsyncFixer](https://github.com/semihokur/AsyncFixer) + [MissingAwaitWarning](https://github.com/ykoksen/unused-task-warning) + [Meziantou.Analyzer](https://github.com/meziantou/Meziantou.Analyzer) + [Sonar](https://github.com/SonarSource/sonar-dotnet): For code analyzers.
-* [DocFX](https://github.com/dotnet/docfx): For building the documentation site.
-* [CSharpier](https://github.com/belav/csharpier): For formatting code.
-* [GitHub](https://github.com): For hosting code.
-* [Microsoft](https://visualstudio.microsoft.com/vs/features/net-development): For C# and editors.
+- [CreateAndFake](https://github.com/Werecodent/CreateAndFake): For testing behavior.
+- [xUnit](https://github.com/xunit/xunit) + [bUnit](https://bunit.dev): For running tests.
+- [Coverlet](https://github.com/tonerdo/coverlet) + [ReportGenerator](https://danielpalme.github.io/ReportGenerator) + [CodeCov](https://codecov.io): For test coverage.
+- [Bullseye](https://github.com/adamralph/bullseye) + [SimpleExec](https://github.com/adamralph/simple-exec) + [MinVer](https://github.com/adamralph/minver): For project building.
+- [AsyncFixer](https://github.com/semihokur/AsyncFixer) + [MissingAwaitWarning](https://github.com/ykoksen/unused-task-warning) + [Meziantou.Analyzer](https://github.com/meziantou/Meziantou.Analyzer) + [Sonar](https://github.com/SonarSource/sonar-dotnet): For code analyzers.
+- [DocFX](https://github.com/dotnet/docfx): For building the documentation site.
+- [CSharpier](https://github.com/belav/csharpier): For formatting code.
+- [GitHub](https://github.com): For hosting code.
+- [Microsoft](https://visualstudio.microsoft.com/vs/features/net-development): For C# and editors.
